@@ -1,5 +1,5 @@
 {
-  "name": "dep-sentry",
+  "name": "@pabertiyan/dep-sentry",
   "version": "0.1.1",
   "description": "Audit npm dependency versions against package.json ranges and package-lock.json.",
   "keywords": ["npm", "dependencies", "audit", "cli", "typescript"],
@@ -12,8 +12,10 @@
     "url": "https://github.com/pabertiyan/depcheck-ts/issues"
   },
   "type": "module",
-  "bin": "./dist/cli.js",
-  "files": ["dist", "README.md", "LICENSE"],
+  "bin": {
+    "dep-sentry": "./dep-sentry.js"
+  },
+  "files": ["dist", "dep-sentry.js", "README.md", "LICENSE"],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "check": "tsc --noEmit -p tsconfig.json",

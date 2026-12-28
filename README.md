@@ -12,13 +12,13 @@ A small CLI that checks the dependencies in a Node.js project's `package.json` a
 Run it in a project directory:
 
 ```bash
-npx dep-sentry
+npx @pabertiyan/dep-sentry
 ```
 
 Or point it at a project:
 
 ```bash
-npx dep-sentry --path ./my-app
+npx @pabertiyan/dep-sentry --path ./my-app
 ```
 
 Example output:
@@ -35,13 +35,13 @@ tailwindcss 4.3.3  wanted 4.3.3  UPDATE AVAILABLE → 4.3.5
 Get JSON for scripts and CI:
 
 ```bash
-npx dep-sentry --json > dependency-report.json
+npx @pabertiyan/dep-sentry --json > dependency-report.json
 ```
 
 Fail CI when an update within the declared range is available or a dependency is deprecated:
 
 ```bash
-npx dep-sentry --fail-on-outdated
+npx @pabertiyan/dep-sentry --fail-on-outdated
 ```
 
 The command only reads `package.json`, an optional npm `package-lock.json`, and npm registry metadata. It does not install, update, or modify packages. When a lockfile is available, `current` is the resolved version and `wanted` is the declared range. `UPDATE AVAILABLE` means a newer version fits the declared range. `NEW MAJOR AVAILABLE` means the registry's latest version is outside that range. Tags, workspace/file references, and compound ranges that cannot be evaluated are reported as `UNKNOWN RANGE`.
