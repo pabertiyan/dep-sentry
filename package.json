@@ -1,6 +1,6 @@
 {
   "name": "depcheck-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Audit npm dependency versions against package.json ranges and package-lock.json.",
   "keywords": ["npm", "dependencies", "audit", "cli", "typescript"],
   "homepage": "https://github.com/pabertiyan/depcheck-ts#readme",
@@ -12,9 +12,7 @@
     "url": "https://github.com/pabertiyan/depcheck-ts/issues"
   },
   "type": "module",
-  "bin": {
-    "depcheck-ts": "./dist/cli.js"
-  },
+  "bin": "./dist/cli.js",
   "files": ["dist", "README.md", "LICENSE"],
   "scripts": {
     "build": "tsc -p tsconfig.json",
