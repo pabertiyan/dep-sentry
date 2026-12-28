@@ -1,6 +1,6 @@
 {
   "name": "@pabertiyan/dep-sentry",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Audit npm dependency versions against package.json ranges and package-lock.json.",
   "keywords": ["npm", "dependencies", "audit", "cli", "typescript"],
   "homepage": "https://github.com/pabertiyan/depcheck-ts#readme",
