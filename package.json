@@ -1,5 +1,5 @@
 {
-  "name": "depcheck-ts",
+  "name": "dep-sentry",
   "version": "0.1.1",
   "description": "Audit npm dependency versions against package.json ranges and package-lock.json.",
   "keywords": ["npm", "dependencies", "audit", "cli", "typescript"],
